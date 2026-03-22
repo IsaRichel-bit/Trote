@@ -1,15 +1,15 @@
-body{
-    margin: 0; font-family: "Segoi UI",sans-serif;
-    background-color: antiquewhite; color: grey;
+body {
+    margin: 0; font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7f6; color: #333;
 }
-.menu{
-    background-color: #1e3c72; padding: 15px 0;
-    position: sticky; /* menu fica sempre no topo*/
-    top: 0; /* posiçao 0 - posicao acima*/
-    z-index: 1000; /* fica sempre por cima dos outros conteudos */
-    box-shadow: 0 2px 10 px rgba(0,0,0,0.2) /* caixa com sobra*/
+.menu {
+    background-color: #1e3c72;  padding: 15px 0;
+    position: sticky; /* menu fica sempre no topo */
+    top: 0; /* posição 0 - posição acima */
+    z-index: 1000; /*  fica sempre por cima dos outros conteúdos */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2); /* caixa com sombra */
 }
-.nav-container{
+.menu-container{
     max-width: 1000px;
     margin: 0 auto;
     display: flex;
@@ -18,158 +18,208 @@ body{
     padding: 0 20px;
 }
 .menu-logo{
-    color: bisque;
-    text-decoration: none; /* link sem estar sublinhado*/
-    font-weight: bold; /*negrito*/
-    font-size: 1.2rem; /*1.2 * 16px*/
-    text-transform: uppercase; /*letra maiuscula*/
+    color: white; /* cor branca */
+    text-decoration: none; /* link sem estar sublinhado */
+    font-weight: bold; /* negrito */
+    font-size: 1.2rem; /* 1.2 * 16px */
+    text-transform: uppercase; /* letra maiúscula */
 }
-.lista{
+.lista {
     list-style: none; display: flex; gap: 20px;
     margin: 0; padding: 0;
 }
-.lista a{ 
-    color: #cbdcf7; text-decoration: none; font-size: 0.9ren;
-    font-weight: 500; transition: color 0.3s;
+.lista a{
+    color: #CBDCF7; text-decoration: none; font-size: 0.9rem;
+    font-weight: 500; transition: color 0.3s; 
 }
-.lista a:hover{
+.lista a:hover {
     color: #ffffff;
 }
-.cabecalho{
-    background: #2534db; color: white; padding: 60px 20px;
+.cabecalho {
+    background-color: #2e4c82; color: white; padding: 60px 20px;
     text-align: center;
 }
 .cabecalho h1{
-    font-size: 2.5ren; margin-bottom: 5px;
+    font-size: 2.5rem; margin-bottom: 5px;
 }
 .cabecalho h2{
     font-weight: 300;
     font-style: italic;
-    color: #fcf403;
-    text-shadow: 0 2px 22px #b6c70284;
-    font-size: 1.8rem;
+    color: #ffd700; 
 }
 .principal{
     /* -40px subiu auto embaixo e 40 é na lateral */
     max-width: 900px; margin: -40px auto 40px; padding: 20px;
-    border-radius: 10px;
-    box-shadow: 8px;
 }
-.cabecalho-logo{
-    width: auto;
-    height: 180px;
-    border-radius: 15px;
-    box-shadow: 0 0 63px #22232518;
-    
-}
-
-
-
-
-/*----------------------------------separação--------------------------------------*/
-
-.missao-valores{
+section {
+  
     background: white;
-    padding: 22px 27px;
-    border-radius: 18px;
-    box-shadow: 12px 12px 22px #33333332;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
-.pillar strong{
-    font-size: 22px;
+.importante {
+    display: flex;
+    gap: 20px;
+}
+.card-meta {
+   
+    flex: 1; background: #eef5ff; padding: 15px; border-left: 5px solid #2a5298;
+    border-radius: 8px;
+}
+.recompensas ul {
+    list-style: none;
     padding: 0;
-    margin: 0;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-p{
-    font-family: Arial, Helvetica, sans-serif;
-    color: #424242;
-    font-size: 14px;
+.recompensas li {
+    background: #e9f7ef; margin: 8px 0; padding: 10px;
+    border-radius: 5px; color: #27ae60; font-weight: bold;
 }
-.missao-valores h3{
-    font-size: 32px;
-    margin-bottom: 0;
-    margin-top: 2px;
-    color: black;
-    text-shadow: 2px 2px 1px #2f2f2f43;
+.texto-introducao p {
+    line-height: 1.6; /* melhora a leitura de textos longos */
+    margin-bottom: 20px;
+    text-align: justify; /* alinhamento justificado - alinha à esquerda e à direta */
 }
-.pillar1 p{
-    color: black;
+.lista-valores {
+    list-style: none;
+    padding: 0;
 }
-.objetivo1{
-    background: white;
-    padding: 22px 27px;
-    border-radius: 18px;
-    box-shadow: 12px 12px 22px #33333332;
+.lista-valores li {
+    background: #eef5ff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #1e3c72;
 }
-.objetivo1 strong{
-    color: black;
-    font-size: 32px;
-    margin-bottom: 0;
-    margin-top: 2px;
-    text-shadow: 2px 2px 1px #2f2f2f43;
+table {
+    width: 100%; border-collapse: collapse; margin-top: 20px;
+    background-color: white;
 }
-.objetivo1 p{
-    color: black;
+
+th, td {
+    padding: 15px; text-align: left; border-bottom: 1px solid #ddd;
 }
-.datas1{
-    background: white;
-    padding: 27px 20px;
-    border-radius: 18px;
-    box-shadow: 12px 12px 22px #33333332;
+
+th {
+    background-color: #2a5298;
+}
+
+.box-amarela {
+    width: 25px; height: 25px;
+    border-radius: 4px;
+    background: yellow;
+}
+.prova{
+    background-color: #f4f7f6;
+}
+.alimentacao{
+    background-color: white;
+    text-align: left;
+    padding: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    justify-content: space-between;
+}
+.kit{
+    background-color: rgba(255, 255, 0, 0.1);
+    list-style-type: none;
+    border-radius: 4px;
+    border: 2px dotted yellow;
+    line-height: 1.6;
+}
+.itens{
+    background-color: white;   
+    padding: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    justify-content: space-between;
+}
+.cabeca{
+    color: white;
+    text-transform: uppercase;
+}
+.suplementos{
+    background-color:rgba(255, 0, 0, 0.1);   
+    padding: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    justify-content: space-between;
+    border-left: 5px solid red;
+}
+.marcas{
+   font-weight: bold; 
+}
+.campanha{
+    background-color: white;
+    text-align: left;
+    padding: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    justify-content: space-between;
+    list-style-type: none;
+}
+.campanha li{
+    color: #998f1f;
+    font-weight: bold;
+}
+.sangue{
+    background-color: white;
+    text-align: left;
+    padding: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    justify-content: space-between;
+    list-style-type: none;
+}
+.sangue p  {
+    color: #998f1f;
+}
+.memorias{
+    background-color:rgba(255, 255, 0, 0.2);   
+    padding: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    justify-content: space-between;
+    border-left: 5px solid yellow; 
+    list-style-type: none; 
+}
+.memorias p{
+    color: #998f1f;
+}
+.social{
+    background-color:rgba(255, 255, 0, 0.2);   
+    padding: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    justify-content: space-between;
+    border-left: 5px solid yellow;
+    list-style-type: none;
+}
+.social p{
+    color: #998f1f;
+}
+.album{
+     background-color:rgba(255, 255, 0, 0.2);   
+    padding: 15px;
+    max-width: 1000px;
+    margin: 20px auto;
+    justify-content: space-between;
+    border-left: 5px solid yellow;
+    list-style-type: none;
+}
+.album p{
+    color: #998f1f;
+}
+.rodape{
+    background-color: #1e3c72;  padding: 15px 0;
+    position: sticky; /* menu fica sempre no topo */
+    top: 0; /* posição 0 - posição acima */
+    z-index: 1000; /*  fica sempre por cima dos outros conteúdos */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2); /* caixa com sombra */
+    color: white;
+    border-top: 5px solid yellow;
     display: flex;
-}
-.datas2{
-    font-size: 14px;
-    background-color: #e9effa; 
-    width: 380px;
-    border-radius: 15px;
-    padding: 12px 23px;
-    padding-right: 12px;
-    margin: 0 20px;
-    box-shadow: -8px 0 0 #083b9c; 
-    color: rgb(63, 63, 63);
-}
-.datas3{
-    font-size: 14px;
-    background-color: #e9effa; 
-    width: 380px;
-    border-radius: 15px;
-    padding: 12px 23px;
-    margin: 0 20px;
-    box-shadow: -8px 0 0 #083b9c;
-    color: rgb(63, 63, 63);
-}
-.quando{
-    background: white;
-    padding: 22px 27px;
-    border-radius: 18px;
-    box-shadow: 12px 12px 22px #33333332;
-    display: flex;
-}
-.quando2{
-    background-color: rgb(225, 255, 217);
-    font-weight: 600;
-    width: 840px;
-    padding: 0 2px;
-    border-radius: 10px;
-}
-.quando p{
-    color: rgb(1, 196, 1);
-    font-size: 16px;
-    margin: 8px;
-    padding: 12px 0;
-}
-.quando3{
-    background-color: rgb(225, 255, 217);
-    font-weight: 600;
-    width: 840px;
-    padding: 0 2px;
-    border-radius: 10px;
-}
-.quando4{
-    background-color: rgb(225, 255, 217);
-    font-weight: 600;
-    width: 840px;
-    padding: 0 2px;
-    border-radius: 10px;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; 
 }
